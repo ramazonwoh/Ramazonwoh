@@ -4,7 +4,6 @@ Web Developer from Tajikistan. I enjoy building clean, thoughtful web applicatio
 
 - 🔭 Currently working on **ZudGo** and **My-Profile**
 - 🌱 Currently learning HTML, CSS, JavaScript and TypeScript
-- 📫 Contact: romikshamsiev@gmail.com
 
 ### 🛠 Tech Stack
 
