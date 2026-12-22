@@ -1,11 +1,14 @@
 ### 👋 Hi there, I'm Ramazon
 
+_____________________________________________________________________________________________________________________________________________________
+
 Web Developer from Tajikistan. I enjoy building clean, thoughtful web applications and learning new technologies.
 
 - 🔭 Currently working on **ZudGo** and **My-Profile**
 - 🌱 Currently learning HTML, CSS, JavaScript and TypeScript
 
 ### 🛠 Tech Stack
+_____________________________________________________________________________________________________________________________________________________
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
